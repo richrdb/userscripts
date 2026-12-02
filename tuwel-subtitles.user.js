@@ -1,8 +1,10 @@
 // ==UserScript==
 // @name         TUWEL Subtitle Download
 // @namespace    local.tuwel-subtitles
-// @version      1.6.8
+// @version      1.6.9
 // @description  Download subtitles for one recording or all listed recordings for a selected subtitle track.
+// @downloadURL  https://raw.githubusercontent.com/richrdb/userscripts/main/tuwel-subtitles.user.js
+// @updateURL    https://raw.githubusercontent.com/richrdb/userscripts/main/tuwel-subtitles.user.js
 // @match        https://tuwel.tuwien.ac.at/mod/opencast/view.php*
 // @run-at       document-idle
 // @grant        unsafeWindow

@@ -1,7 +1,9 @@
 // ==UserScript==
 // @name         Clean URL
-// @version      2.2
+// @version      2.2.1
 // @description  Shortens shareable URLs and strips leftover query junk.
+// @downloadURL  https://raw.githubusercontent.com/richrdb/userscripts/main/clean-url.user.js
+// @updateURL    https://raw.githubusercontent.com/richrdb/userscripts/main/clean-url.user.js
 // @match        *://*/*
 // @run-at       document-idle
 // @grant        none
