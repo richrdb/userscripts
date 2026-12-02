@@ -1,0 +1,30 @@
+! Title: YouTube Debloat
+! Homepage: https://github.com/richrdb/userscripts
+
+! Shorts (Desktop)
+www.youtube.com##ytd-reel-shelf-renderer
+www.youtube.com##ytd-rich-section-renderer:has(ytd-rich-shelf-renderer[is-shorts])
+www.youtube.com##grid-shelf-view-model:has(ytm-shorts-lockup-view-model, ytm-shorts-lockup-view-model-v2, a[href^="/shorts/"])
+www.youtube.com##ytd-rich-item-renderer:has(a[href^="/shorts/"])
+www.youtube.com##ytd-video-renderer:has(a[href^="/shorts/"])
+www.youtube.com##ytd-grid-video-renderer:has(a[href^="/shorts/"])
+www.youtube.com##ytd-compact-video-renderer:has(a[href^="/shorts/"])
+www.youtube.com##yt-lockup-view-model:has(a[href^="/shorts/"])
+www.youtube.com##ytd-guide-entry-renderer:has(a[title="Shorts"])
+www.youtube.com##ytd-mini-guide-entry-renderer[aria-label="Shorts"]
+www.youtube.com##yt-tab-shape[tab-title="Shorts"]
+
+! Shorts (Mobile)
+m.youtube.com##ytm-reel-shelf-renderer
+m.youtube.com##ytm-rich-section-renderer:has(ytm-shorts-lockup-view-model, ytm-shorts-lockup-view-model-v2)
+m.youtube.com##ytm-video-with-context-renderer:has(a[href^="/shorts/"])
+m.youtube.com##ytm-pivot-bar-item-renderer:has(.pivot-shorts)
+m.youtube.com##yt-tab-shape[tab-title="Shorts"]
+
+! Playables, promos & end-screen cards
+www.youtube.com##ytd-rich-section-renderer:has(a[href^="/playables"])
+www.youtube.com##ytd-guide-entry-renderer:has(a[href="/playables"])
+www.youtube.com##ytd-statement-banner-renderer
+www.youtube.com##ytd-banner-promo-renderer
+www.youtube.com##ytd-merch-shelf-renderer
+www.youtube.com##.ytp-ce-element
